@@ -1,0 +1,52 @@
+{
+  "services": [
+    {
+      "id": "long-form",
+      "title": "Long form Video Editing",
+      "description": "Thoughtful pacing and structure for videos that keep a story moving.",
+      "icon": "film",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "short-form",
+      "title": "Short form Video Editing",
+      "description": "Concise, engaging edits built for vertical platforms and fast-moving audiences.",
+      "icon": "clapperboard",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "documentary",
+      "title": "Documentary-style Editing",
+      "description": "Story-led edits with a clear narrative, rhythm and visual direction.",
+      "icon": "clapperboard",
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": "motion-graphics",
+      "title": "Motion Graphics",
+      "description": "Purposeful motion and visual design that make ideas easier to understand.",
+      "icon": "shapes",
+      "visible": true,
+      "order": 4
+    },
+    {
+      "id": "talking-head",
+      "title": "Talking Head Editing",
+      "description": "Clean, focused edits that support the speaker and keep the message clear.",
+      "icon": "mic-2",
+      "visible": true,
+      "order": 5
+    },
+    {
+      "id": "video-ads",
+      "title": "Video Ads",
+      "description": "Purposeful promotional edits that communicate an idea quickly.",
+      "icon": "megaphone",
+      "visible": true,
+      "order": 6
+    }
+  ]
+}
